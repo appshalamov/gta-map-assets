@@ -1,6 +1,6 @@
 {
  "source": "https://github.com/rolux/gtadb.org",
- "source_commit": "8494033381a86417188190ad277052bca390273c",
+ "source_commit": "94c9c16cef3e3ce7517b00bbee21439f3535333f",
  "tiles_gta5": {
   "radar": {
    "template": "maps/tiles/5/radar/{z}/{z},{y},{x}.jpg",
@@ -77,7 +77,7 @@
   },
   "6": {
    "files": 714,
-   "bytes": 178923595
+   "bytes": 179750165
   }
  },
  "missing_in_gtadb": []
